@@ -12,7 +12,7 @@ Shabornee (ECE444 - Fall 2025)
 ## Performance Results
 
 ### Latency Boxplot
-![Latency Performance](latency_boxplot.png)
+![Latency Performance Boxplot](latency_boxplot.png)
 
 The boxplot visualizes the latency performance for each test case, based on 100 API calls per case.
 
